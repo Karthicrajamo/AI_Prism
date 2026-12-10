@@ -1,0 +1,36 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: prism-gateway
+  threads:
+    virtual:
+      enabled: true          # one cheap virtual thread per request, including long streams
+  datasource:
+    url: jdbc:h2:file:./prism-db/prism;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password: ""
+  jackson:
+    generator:
+      write-bigdecimal-as-plain: true   # costs like 0.0000135, never 1.35E-5
+  sql:
+    init:
+      mode: always           # schema.sql uses IF NOT EXISTS, so restarts keep data
+
+prism:
+  data-dir: data                       # model_pricing.json, seed_keys.json, gateway_config(.sample).json
+  admin-token: ${PRISM_ADMIN_TOKEN:prism-admin-demo}
+  connect-timeout: 1s
+  read-timeout: 2500ms                 # the mock "slow" drill uses 3s, so we fail over instead of hanging
+  max-upstream-connections: 16         # per provider; excess requests queue for up to pool-timeout
+  pool-timeout: 10s
+  cache-ttl: 1h
+  cache-max-entries-per-key: 500
+  start-mocks: true                    # also start mock providers alpha (:9001) and beta (:9002); set false if you run them yourself
+  embedder: concept                    # "concept" (offline, default) or "openai" (needs OPENAI_API_KEY)
+
+logging:
+  level:
+    root: INFO
+    io.prism: INFO

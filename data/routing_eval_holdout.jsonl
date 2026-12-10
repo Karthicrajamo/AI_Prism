@@ -1,0 +1,12 @@
+{"id": "hold_001", "expected_tier": "fast", "note": "simple fact", "prompt": "What year did the Berlin Wall fall?"}
+{"id": "hold_002", "expected_tier": "fast", "note": "format conversion", "prompt": "Convert this list to a comma-separated string: apples, pears, plums."}
+{"id": "hold_003", "expected_tier": "fast", "note": "long data, trivial count", "prompt": "Here are this week's deploys: Mon api v1.4, Mon web v2.1, Tue api v1.5, Wed worker v0.9, Wed web v2.2, Thu api v1.6, Fri web v2.3, Fri worker v1.0, Sat api v1.7. How many deploys happened on Wednesday?"}
+{"id": "hold_004", "expected_tier": "fast", "note": "summarize short text", "prompt": "Summarize in one sentence: the meeting moved to Thursday because the room was double-booked."}
+{"id": "hold_005", "expected_tier": "fast", "note": "simple definition", "prompt": "What does JSON stand for?"}
+{"id": "hold_006", "expected_tier": "fast", "note": "greeting rewrite", "prompt": "Make this friendlier: 'Your ticket is closed.'"}
+{"id": "hold_007", "expected_tier": "smart", "note": "short but deep", "prompt": "Why does TCP slow start hurt short-lived HTTP connections?"}
+{"id": "hold_008", "expected_tier": "smart", "note": "design", "prompt": "Design an idempotency scheme for a payments API that retries on timeouts."}
+{"id": "hold_009", "expected_tier": "smart", "note": "proof", "prompt": "Show that there are infinitely many primes."}
+{"id": "hold_010", "expected_tier": "smart", "note": "diagnosis", "prompt": "Memory on our Node service grows 2% per hour until it crashes. What are the likely causes and how would you narrow it down?"}
+{"id": "hold_011", "expected_tier": "smart", "note": "comparison", "prompt": "Should we use Kafka or RabbitMQ for an order pipeline that needs replay? Weigh the trade-offs."}
+{"id": "hold_012", "expected_tier": "smart", "note": "algorithm", "prompt": "Find the k most frequent words in a 50GB log file with 2GB of RAM. Describe the algorithm."}

@@ -1,0 +1,11 @@
+target/
+prism-db/
+*.db
+.idea/
+*.iml
+.vscode/
+.DS_Store
+__pycache__/
+*.log
+frontend/node_modules/
+frontend/dist/

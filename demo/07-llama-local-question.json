@@ -1,0 +1,6 @@
+{
+  "model": "llama-local",
+  "messages": [
+    { "role": "user", "content": "Explain what an API gateway does in two sentences." }
+  ]
+}

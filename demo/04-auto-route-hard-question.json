@@ -1,0 +1,1 @@
+{"model":"auto","messages":[{"role":"user","content":"Design a rate limiter for a multi-tenant API and explain the trade-offs."}]}
